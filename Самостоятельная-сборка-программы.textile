@@ -10,7 +10,7 @@ sudo apt install g++
 
 export QTDIR=/usr/share/qt4.
 
-Затем необходимо скачать исходники программы в архиве ZIP [здесь](https://github.com/morozovvl/qbalance/archive/master.zip) и развернуть содержимое архива в папке qbalance (можете назвать ее по-своему) в домашнем каталоге.
+Затем необходимо скачать исходники программы в архиве ZIP "здесь":https://github.com/morozovvl/qbalance/archive/master.zip и развернуть содержимое архива в папке qbalance (можете назвать ее по-своему) в домашнем каталоге.
 
 
 

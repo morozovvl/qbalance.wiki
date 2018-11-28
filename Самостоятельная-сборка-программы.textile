@@ -47,6 +47,11 @@ cd ../qtbindings
 qmake
 make
 
+По окончании компиляции перенесем файлы "обертки" туда, где их будет искать программа:
+
+mkdir ../../../plugins/script
+mv ../plugins/script/* ../../../plugins/script
+
 
 
 

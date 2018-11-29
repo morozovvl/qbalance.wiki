@@ -60,6 +60,7 @@ mkdir plugins/script
 mv src/qtscriptgenerator/plugins/script/* plugins/script
 
 
+Сборка программы закончена.
 
 
 

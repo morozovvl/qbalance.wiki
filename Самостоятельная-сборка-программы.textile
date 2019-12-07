@@ -1,14 +1,25 @@
 *Ubuntu*
 
-Перед сборкой программы необходимо выполнить следующие команды по установке пакетов, необходимых для ее компиляции:
+Перед самостоятельной сборкой программы необходимо установить следующие пакеты:
 
-sudo apt install libqt4-dev
-sudo apt install make
-sudo apt install g++
+sudo apt-get install build-essential ^libxcb.* libx11-xcb-dev libglu1-mesa-dev libxrender-dev libpq-dev qtchooser qt4-default udev libudev-dev cmake
 
-а так же необходимо установить переменную окружения QTDIR:
+Затем скачать исходники библиотеки Qt4 отсюда:
+"http://download.qt-project.org/archive/qt/4.8/4.8.7/qt-everywhere-opensource-src-4.8.7.zip":http://download.qt-project.org/archive/qt/4.8/4.8.7/qt-everywhere-opensource-src-4.8.7.zip
 
-export QTDIR=/usr/share/qt4.
+Развернуть архив Qt4 в какой-либо каталог и выполнить следующую команду конфигурирования сборки Qt4:
+./configure -platform linux-g++ -no-phonon -release -opensource -no-qt3support -nomake demos -nomake examples -confirm-license -no-exceptions -qt-sql-psql -qt-sql-sqlite -no-openssl -no-accessibility
+
+Перед сборкой Qt4 в файле конфигурации /mkspecs/linux-g++/qmake.conf в последней строке добавить ключ:
+QMAKE_CXXFLAGS += -std=c++98
+
+И выполнить команды
+qmake
+make
+sudo make install
+
+Библиотека Qt4 установлена.
+
 
 Затем необходимо скачать исходники программы в архиве ZIP "здесь":https://github.com/morozovvl/qbalance/archive/master.zip и развернуть содержимое архива в папке qbalance (можете назвать ее по-своему) в домашнем каталоге.
 
